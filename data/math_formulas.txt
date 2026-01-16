@@ -1,0 +1,45 @@
+TOPIC: ALGEBRA
+The quadratic formula is x = (-b ± sqrt(b^2 - 4ac)) / 2a.
+Distributive Law: a(b + c) = ab + ac.
+(a + b)^2 = a^2 + b^2 + 2ab.
+(a - b)^2 = a^2 + b^2 - 2ab.
+Difference of Squares: a^2 - b^2 = (a - b)(a + b).
+Logarithm Rules: log(ab) = log(a) + log(b); log(a/b) = log(a) - log(b).
+
+TOPIC: CALCULUS
+The derivative of x^n is n*x^(n-1).
+The derivative of sin(x) is cos(x).
+The derivative of cos(x) is -sin(x).
+The integral of x^n is (x^(n+1))/(n+1) + C.
+Chain Rule: d/dx [f(g(x))] = f'(g(x)) * g'(x).
+Product Rule: (uv)' = u'v + uv'.
+Quotient Rule: (u/v)' = (u'v - uv') / v^2.
+
+TOPIC: PROBABILITY
+Probability P(E) = Number of Favorable Outcomes / Total Number of Outcomes.
+P(A and B) = P(A) * P(B) if events are independent.
+P(A or B) = P(A) + P(B) - P(A and B).
+Conditional Probability: P(A|B) = P(A and B) / P(B).
+Bayes' Theorem: P(A|B) = [P(B|A) * P(A)] / P(B).
+
+TOPIC: LINEAR ALGEBRA
+Determinant of a 2x2 matrix [[a, b], [c, d]] is (ad - bc).
+A matrix is invertible if and only if its determinant is non-zero.
+Eigenvalue Equation: Av = λv.
+
+COMMON MISTAKES
+Mistake: Thinking (a+b)^2 = a^2 + b^2. Correct: It is a^2 + b^2 + 2ab.
+Mistake: Dividing by zero when solving equations. Correct: Always check if the divisor can be zero.
+Mistake: Forgetting the constant of integration (+C) in indefinite integrals.
+
+SOLUTION TEMPLATE: PROBABILITY
+1. Define the sample space (Total outcomes).
+2. Define the event E (Favorable outcomes).
+3. Calculate |E| and |S|.
+4. Compute P(E) = |E|/|S|.
+
+SOLUTION TEMPLATE: CALCULUS OPTIMIZATION
+1. Identify the function to maximize/minimize.
+2. Find the first derivative and set it to zero.
+3. Solve for the critical points.
+4. Verify using the second derivative test.
